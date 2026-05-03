@@ -37,8 +37,6 @@ CallbackReturn DiffDriveArduino::on_init(const hardware_interface::HardwareInfo 
   r_wheel_.setup(cfg_.right_wheel_name, cfg_.enc_counts_per_rev);
   arduino_.setup(cfg_.device, cfg_.baud_rate, cfg_.timeout);
 
- -----------------------------------------------------------
-
   RCLCPP_INFO(logger_, "Finished Configuration");
   return CallbackReturn::SUCCESS;
 }
